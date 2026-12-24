@@ -1,1 +1,1 @@
-FROM almalinux:9 #  Equivalent to RHEL 9
+FROM almalinux:9 
